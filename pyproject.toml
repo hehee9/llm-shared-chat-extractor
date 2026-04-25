@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-shared-chat-extractor"
+version = "0.1.0"
+description = "Extract public shared ChatGPT, Gemini, and Claude conversations without browser automation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "gyugy" }]
+
+[project.scripts]
+llm-shared-chat = "llm_shared_chat.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

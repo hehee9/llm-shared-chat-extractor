@@ -1,0 +1,17 @@
+{
+  "name": "llm-shared-chat-extractor",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Extract public shared ChatGPT, Gemini, and Claude conversations without browser automation.",
+  "bin": {
+    "llm-shared-chat-js": "./js/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test js/test/*.test.mjs",
+    "check": "node --check js/src/index.mjs && node --check js/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
